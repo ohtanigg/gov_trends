@@ -1,0 +1,77 @@
+# === 環境・認証情報 ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+service_account*.json
+*_credentials.json
+*_secret*.json
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === データファイル (機密・大容量) ===
+*.csv
+*.tsv
+*.xlsx
+*.xls
+!sample_data/
+data/raw/
+data/interim/
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+
+# === ログ・出力 ===
+*.log
+logs/
+output/
+results/
+reports/generated/
+
+# === IDE / エディタ ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === キャッシュ ===
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# === node (フロントエンドがある場合) ===
+node_modules/
+npm-debug.log*
+yarn-error.log*
