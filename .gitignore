@@ -1,3 +1,7 @@
+# === clasp / Apps Script ===
+# 認証トークンはホームディレクトリ (~/.clasprc.json) に置くこと
+# .clasp.json はコミット対象（Script IDのみ含む）
+
 # === 環境・認証情報 ===
 .env
 .env.*
